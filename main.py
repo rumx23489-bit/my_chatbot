@@ -2,14 +2,13 @@
 from gemini_client import ask_gemini
 from file_utils import save_file
 
-
 history = []
 
 print("Welcome to Gemini Chatbot with Memory!")
+print("Type 'help' to see available commands.")
 print("Type 'history' to see conversation.")
 print("Type 'clear' to clear memory.")
 print("Type 'exit' to save and stop.\n")
-
 
 while True:
 
@@ -17,7 +16,15 @@ while True:
 
     command = user_message.strip().lower()
 
-    if command == "exit":
+    if command == "help":
+
+        print("Available commands:")
+        print("history - View conversation history")
+        print("count - Count total messages")
+        print("clear - Clear conversation memory")
+        print("exit - Save and exit")
+
+    elif command == "exit":
 
         conversation_text = ""
 
@@ -65,3 +72,4 @@ while True:
         })
 
         print("Gemini:", reply)
+
