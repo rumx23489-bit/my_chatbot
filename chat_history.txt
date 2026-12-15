@@ -1,0 +1,4 @@
+user: my name is samra
+model: Hey Samra! It's great to meet you. What are we studying together today?
+user: what is my name?
+model: Your name is Samra! Want to get back to studying now?
