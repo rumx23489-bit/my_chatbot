@@ -41,6 +41,10 @@ while True:
             for message in history:
                 print(f'{message["role"]}: {message["text"]}')
 
+    elif command == "count":
+
+        print("Total messages in history:", len(history))
+
     elif command == "clear":
 
         history.clear()
